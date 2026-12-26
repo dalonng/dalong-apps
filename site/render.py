@@ -90,19 +90,27 @@ def page_html(lang, page, strings):
     )
 
 
+def asset_url(path, data):
+    # A changed asset needs a fresh URL while the CDN still holds the previous copy.
+    version = sha256(data).hexdigest()[:12]
+    return f"/{path.relative_to(PUBLIC).as_posix()}?v={version}"
+
+
 def render():
     reference = json.loads(read("locales/zh-Hans.json"))
     output = {}
-    # A changed stylesheet needs a fresh URL while the CDN still holds the previous copy.
-    version = sha256((PUBLIC / "styles.css").read_bytes()).hexdigest()[:12]
+    stylesheet = PUBLIC / "styles.css"
+    style_url = asset_url(stylesheet, stylesheet.read_bytes())
     for lang in LOCALES:
         strings = translations(lang, reference)
-        strings.update(lang=lang, root=root(lang), styleVersion=version)
+        strings.update(lang=lang, root=root(lang), styleUrl=style_url)
         folder = PUBLIC / root(lang).lstrip("/")
+        for name in ("today", "week", "month"):
+            asset = folder / "assets" / f"{name}.svg"
+            output[asset] = read(asset.name).format(**strings)
+            strings[name + "Url"] = asset_url(asset, output[asset].encode("utf-8"))
         for page, path in PAGES.items():
             output[folder / path / "index.html"] = page_html(lang, page, strings)
-        for name in ("today.svg", "week.svg", "month.svg"):
-            output[folder / "assets" / name] = read(name).format(**strings)
     return output
 
 
