@@ -1,0 +1,20 @@
+<svg lang="es" xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166" font-size="17" font-family="system-ui, sans-serif" fill="#64697b">
+  <rect x="10" y="47" width="435" height="56" rx="2" fill="#ffeed8"/>
+  <path d="M10 12H445M10 124H445" stroke="#e8eaf0"/>
+  <path d="M10 68H445" stroke="#8d8e97" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="466" y="17">68</text>
+  <text x="466" y="73">60</text>
+  <text x="466" y="129">52</text>
+  <polyline fill="none" stroke="#f38a1c" stroke-width="2.5" stroke-linejoin="round" points="10,89 82.5,68 155,75 227.5,47 300,61 372.5,103 445,82"/>
+  <g fill="#ee8110">
+    <circle cx="10" cy="89" r="5"/>
+    <circle cx="82.5" cy="68" r="5"/>
+    <circle cx="155" cy="75" r="5"/>
+    <circle cx="227.5" cy="47" r="5"/>
+    <circle cx="300" cy="61" r="5"/>
+    <circle cx="372.5" cy="103" r="5"/>
+    <circle cx="445" cy="82" r="5"/>
+  </g>
+  <text x="6" y="159">Hace 6 días</text>
+  <text x="449" y="159" text-anchor="end">Hoy</text>
+</svg>

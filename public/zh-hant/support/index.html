@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技術支援與常見問題 · BeatSense 心律感知</title>
+  <meta name="description" content="瞭解如何連接 Apple 的「健康」App、查看 BeatSense 的個人基準值與睡眠階段、排除紀錄遺漏或同步問題，以及聯絡開發者。">
+  <link rel="canonical" href="https://dalonng.com/zh-hant/support/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dalonng.com/support/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://dalonng.com/zh-hant/support/">
+  <link rel="alternate" hreflang="en" href="https://dalonng.com/en/support/">
+  <link rel="alternate" hreflang="de" href="https://dalonng.com/de/support/">
+  <link rel="alternate" hreflang="es" href="https://dalonng.com/es/support/">
+  <link rel="alternate" hreflang="fr" href="https://dalonng.com/fr/support/">
+  <link rel="alternate" hreflang="ja" href="https://dalonng.com/ja/support/">
+  <link rel="alternate" hreflang="ko" href="https://dalonng.com/ko/support/">
+  <link rel="alternate" hreflang="x-default" href="https://dalonng.com/support/">
+  <link rel="icon" href="/assets/beatsense.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=2fffbf56a0ca">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="brand" href="/zh-hant/"><img src="/assets/beatsense.svg" alt="" width="44" height="44">BeatSense</a>
+    <nav aria-label="主導覽">
+      <a href="/zh-hant/">概覽</a>
+      <a href="/zh-hant/#features">功能</a>
+      <a href="/zh-hant/support/" aria-current="page">技術支援</a>
+      <a href="/zh-hant/privacy/">隱私權政策</a>
+    </nav>
+    <button type="button" class="language" popovertarget="languages" aria-label="選擇語言 · 繁體中文">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+        <circle cx="12" cy="12" r="9.5"/>
+        <ellipse cx="12" cy="12" rx="4.2" ry="9.5"/>
+        <path d="M2.5 12h19"/>
+      </svg>
+      繁體中文
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg>
+    </button>
+    <div id="languages" popover>
+      <a lang="zh-Hans" hreflang="zh-Hans" href="/support/">简体中文</a>
+      <a lang="zh-Hant" hreflang="zh-Hant" href="/zh-hant/support/" aria-current="page">繁體中文</a>
+      <a lang="en" hreflang="en" href="/en/support/">English</a>
+      <a lang="de" hreflang="de" href="/de/support/">Deutsch</a>
+      <a lang="es" hreflang="es" href="/es/support/">Español</a>
+      <a lang="fr" hreflang="fr" href="/fr/support/">Français</a>
+      <a lang="ja" hreflang="ja" href="/ja/support/">日本語</a>
+      <a lang="ko" hreflang="ko" href="/ko/support/">한국어</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="banner">
+      <div class="wrap">
+        <h1>技術支援</h1>
+        <p>BeatSense 心律感知 · iPhone 和 iPad</p>
+      </div>
+    </div>
+    <div class="wrap document">
+      <aside aria-label="技術支援目錄">
+        <a href="#start">快速上手</a>
+        <a href="#questions">常見問題</a>
+        <a href="#contact">聯絡開發者</a>
+      </aside>
+      <div>
+        <section id="start">
+          <h2>快速上手</h2>
+          <ol>
+            <li>確認裝置執行的是 iOS 27、iPadOS 27 或以上版本。打開 Apple 的「健康」App，查看是否已有心率或睡眠等紀錄。</li>
+            <li>打開「心律感知」，點一下「繼續」。在系統授權畫面中選擇允許讀取的類別，至少選取一項已有紀錄的指標。</li>
+            <li>回到「今天」查看最新的測量值。點一下睡眠卡片查看各個睡眠階段，或在「趨勢」中切換查看最近 7 天或 30 天的資料。</li>
+          </ol>
+        </section>
+
+        <section id="questions">
+          <h2>常見問題</h2>
+          <details id="baselines" open>
+            <summary>個人基準值怎麼算？為什麼還沒顯示？</summary>
+            <p>以靜止心率為例，BeatSense 會將過去每天可供比較的測量值由小到大排列，取中位數作為個人基準值。圖表中的色帶涵蓋這些測量值中間約 80% 的範圍，用來呈現你平常的波動情形，不能用於診斷疾病。</p>
+            <p>計算靜止心率、睡眠心率和 HRV 的基準值時，BeatSense 會從昨天往前推算 28 天，優先採用其中至少 21 天的紀錄。若紀錄不足，會依序嘗試採用 14 天內至少 10 天、7 天內至少 5 天的紀錄。更換資料來源或裝置型號後，可供比較的紀錄可能會變少。</p>
+          </details>
+          <details>
+            <summary>已經授權了，為什麼還停在歡迎畫面？</summary>
+            <p>前往「設定」→「隱私權與安全性」→「健康」，選擇「心律感知」（BeatSense），確認已允許讀取有紀錄的項目。只分享出生日期、生理性別或體力消耗，無法完成連線。</p>
+            <p>回到 App 後，BeatSense 會自動檢查。如果看不到紀錄，可能是尚未測量或同步尚未完成。請先到「健康」App 確認資料，也可以參閱 <a href="https://support.apple.com/zh-tw/108779">Apple 的健康資料管理指南</a>。</p>
+          </details>
+          <details>
+            <summary>為什麼睡眠時間和「健康」App 顯示的不同？</summary>
+            <p>BeatSense 會將睡眠歸在醒來的那一天，並選取實際睡眠時間最長的時段作為主要睡眠。單獨的午睡、清醒時段和沒有紀錄的空檔都不會計入。若資料來源只記錄了總睡眠時間，畫面上就無法顯示各個睡眠階段。</p>
+          </details>
+          <details>
+            <summary>有心率紀錄，為什麼看不到睡眠心率？</summary>
+            <p>睡眠心率只採計當晚主要睡眠期間的心率測量值。請檢查是否已允許讀取睡眠和心率兩類資料，並確認睡眠期間有心率紀錄。白天的測量值不會用來填補夜間缺少的資料。</p>
+          </details>
+          <details>
+            <summary>首次同步需要多久？中途離開 App 怎麼辦？</summary>
+            <p>首次同步會先處理最近 90 天的紀錄，再分批補齊更早的紀錄。所需時間取決於紀錄筆數。若同步中斷，請解鎖裝置，重新打開 App 並讓它留在前景。BeatSense 會從上次儲存的進度繼續同步。</p>
+          </details>
+          <details>
+            <summary>趨勢圖中的虛線代表什麼？</summary>
+            <p>連接兩個測量值的虛線表示中間有一天或多天缺少資料。點一下某一天，即可查看當天是否有紀錄。計算平均值時會略過沒有資料的日期。橫跨圖表的水平虛線則代表個人基準值。</p>
+          </details>
+          <details>
+            <summary>如何更改權限或清除裝置上的紀錄？</summary>
+            <p>你隨時都可以在系統設定中關閉個別項目的讀取權限。若要清除 BeatSense 已儲存在裝置上的資料，請選擇「刪除 App」。詳情請參閱<a href="/zh-hant/privacy/#control">權限與資料刪除</a>。</p>
+          </details>
+        </section>
+
+        <section id="contact" class="contact">
+          <h2>聯絡開發者</h2>
+          <p>問題還沒解決嗎？請寄電子郵件至 <a href="mailto:dalonng@gmail.com?subject=BeatSense%20Support">dalonng@gmail.com</a>，並附上裝置型號、系統版本、BeatSense 版本，以及重現問題的步驟。</p>
+          <p>請勿傳送健康紀錄、出生日期或含有個人資料的螢幕截圖。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 BeatSense</p>
+    <div><a href="/zh-hant/">回到首頁</a><a href="/zh-hant/privacy/">隱私權政策</a><a href="mailto:dalonng@gmail.com">聯絡我們</a></div>
+  </footer>
+</body>
+</html>

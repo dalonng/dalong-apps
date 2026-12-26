@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="874" viewBox="0 0 402 874"
+     font-family="system-ui, 'PingFang SC', sans-serif" fill="#15161a" font-size="18" lang="en">
+  <title>Today in BeatSense</title>
+  <desc>Sample data. Last night’s sleep was 7 hours and 42 minutes. Resting heart rate was 58 bpm, sleeping heart rate was 52 bpm, and heart rate variability was 54 ms.</desc>
+  <defs>
+    <path id="next" d="m0 0 6 6-6 6" fill="none" stroke="#b8bac3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="heart" d="M12 22C9 20 1 14 1 8A6 6 0 0 1 12 4.8 6 6 0 0 1 23 8C23 14 15 20 12 22"/>
+    <g id="normal" fill="#168843" font-size="15" font-weight="550">
+      <path d="m0 0 4 4 8-10" fill="none" stroke="#28b458" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="19" y="5">Normal</text>
+    </g>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="#f3f4f9" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f3f4f9"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-60%" width="130%" height="240%">
+      <feDropShadow dx="0" dy="3" stdDeviation="10" flood-color="#192a4f" flood-opacity=".15"/>
+    </filter>
+  </defs>
+  <rect width="402" height="874" fill="#f3f4f9"/>
+  <g fill="black">
+    <text x="54" y="38" font-weight="650" letter-spacing="-.5">9:41</text>
+    <rect x="139" y="12" width="124" height="36" rx="18"/>
+    <circle cx="243" cy="30" r="7" fill="#0c0c13"/>
+    <circle cx="243" cy="30" r="4" fill="#111629"/>
+    <g transform="translate(280 25)">
+      <rect y="8" width="3.8" height="5" rx="1"/>
+      <rect x="5.5" y="5.5" width="3.8" height="7.5" rx="1"/>
+      <rect x="11" y="3" width="3.8" height="10" rx="1"/>
+      <rect x="16.5" width="3.8" height="13" rx="1"/>
+      <path d="M25 3a14 14 0 0 1 20 0l-2.4 2.5a11 11 0 0 0-15.2 0Zm4 4a8.6 8.6 0 0 1 12 0l-2.3 2.4a5.4 5.4 0 0 0-7.4 0Zm3.8 4a3.2 3.2 0 0 1 4.4 0L35 13.6Z"/>
+      <rect x="50" width="25" height="12.5" rx="4" fill="none" stroke="#777"/>
+      <rect x="51.8" y="1.8" width="21.4" height="8.9" rx="2.5"/>
+      <path d="M77 4q4 2 0 5" opacity=".5"/>
+    </g>
+  </g>
+
+  <text x="23" y="110" font-size="36" font-weight="730">Today</text>
+  <text x="379" y="107" text-anchor="end" font-size="15" fill="#656979">Sample data</text>
+  <g transform="translate(18 131)">
+    <rect width="366" height="264" rx="25" fill="white"/>
+    <path fill="#12aeb9" d="M19 28h24v11h-3v-3H22v3h-3zm1-2v-6q0-2 2-2h18q2 0 2 2v6h-2v-2q0-2-2-2h-4q-2 0-2 2v2h-2v-2q0-2-2-2h-4q-2 0-2 2v2z"/>
+    <text x="51" y="36" font-weight="650" font-size="20">Sleep</text>
+    <use href="#next" x="338" y="22"/>
+    <text x="19" y="82" font-weight="680" font-size="34">7<tspan font-size="17" font-weight="500"> hr </tspan>42<tspan font-size="17" font-weight="500"> min</tspan></text>
+    <text x="345" y="80" text-anchor="end" font-size="15" fill="#71737e">23:16 – 07:10</text>
+
+    <!-- The four rows follow the app’s awake, REM, core and deep sleep colors. -->
+    <g transform="translate(20 104)">
+      <path d="M0 0H326 M0 28H326 M0 56H326 M0 84H326 M0 112H326" stroke="#e9ebf1"/>
+      <path d="M0 0V112 M81 0V112 M163 0V112 M245 0V112 M326 0V112" stroke="#d6d9e3" stroke-dasharray="3 3"/>
+      <g stroke-width="4" stroke-opacity=".35" stroke="#5294ff">
+        <path d="M18 70v28M42 70v28M56 42v28M67 42v28M82 14v56M86 14v56M98 70v28M119 70v28M129 42v28M148 42v28M163 14v56M167 14v56M178 70v28M194 70v28M201 42v28M222 42v28M240 14v56M244 14v56M255 42v28M272 42v28M292 42v28M320 42v28"/>
+      </g>
+      <g fill="#ff9256">
+        <rect x="80" y="3" width="6" height="22" rx="3"/>
+        <rect x="161" y="3" width="6" height="22" rx="3"/>
+        <rect x="238" y="3" width="7" height="22" rx="3"/>
+      </g>
+      <g fill="#49c9f4">
+        <rect x="54" y="31" width="15" height="22" rx="4"/>
+        <rect x="127" y="31" width="23" height="22" rx="4"/>
+        <rect x="199" y="31" width="25" height="22" rx="4"/>
+        <rect x="253" y="31" width="21" height="22" rx="4"/>
+        <rect x="290" y="31" width="32" height="22" rx="4"/>
+      </g>
+      <g fill="#2385fa">
+        <rect y="59" width="20" height="22" rx="4"/>
+        <rect x="40" y="59" width="18" height="22" rx="4"/>
+        <rect x="65" y="59" width="19" height="22" rx="4"/>
+        <rect x="85" y="59" width="15" height="22" rx="4"/>
+        <rect x="117" y="59" width="14" height="22" rx="4"/>
+        <rect x="146" y="59" width="19" height="22" rx="4"/>
+        <rect x="166" y="59" width="14" height="22" rx="4"/>
+        <rect x="192" y="59" width="11" height="22" rx="4"/>
+        <rect x="220" y="59" width="22" height="22" rx="4"/>
+        <rect x="243" y="59" width="14" height="22" rx="4"/>
+        <rect x="270" y="59" width="24" height="22" rx="4"/>
+        <rect x="318" y="59" width="8" height="22" rx="4"/>
+      </g>
+      <g fill="#5654d6">
+        <rect x="16" y="87" width="28" height="22" rx="4"/>
+        <rect x="96" y="87" width="25" height="22" rx="4"/>
+        <rect x="176" y="87" width="20" height="22" rx="4"/>
+      </g>
+      <g fill="#777986" font-size="13">
+        <text y="136">23:16</text>
+        <text x="81" y="136" text-anchor="middle">01:15</text>
+        <text x="163" y="136" text-anchor="middle">03:13</text>
+        <text x="245" y="136" text-anchor="middle">05:12</text>
+        <text x="326" y="136" text-anchor="end">07:10</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(18 411)">
+    <rect width="366" height="328" rx="25" fill="white"/>
+    <path d="M19 103H347 M19 215H347" stroke="#e5e5ea"/>
+    <circle cx="31" cy="31" r="12" fill="#ff8e22"/>
+    <use href="#heart" fill="white" transform="translate(23.1 23.5) scale(.66)"/>
+    <text x="51" y="37" font-weight="630">Resting Heart Rate</text>
+    <use href="#next" x="338" y="25"/>
+    <text x="20" y="81" font-size="34" font-weight="680">58</text>
+    <text x="66" y="62" font-size="14" fill="#178848">−2</text>
+    <text x="66" y="81" font-size="15" fill="#747681">bpm</text>
+    <use href="#normal" x="270" y="71"/>
+
+    <g transform="translate(0 103)">
+      <path fill="#6057db" d="M34 19a12 12 0 1 0 9 17 11 11 0 0 1-9-17m6 0 1.2 3.4L45 24l-3.8 1.2L40 29l-1.5-3.8L35 24l3.5-1.6Z"/>
+      <text x="51" y="37" font-weight="630">Sleeping Heart Rate</text>
+      <use href="#next" x="338" y="25"/>
+      <text x="20" y="88" font-size="34" font-weight="680">52</text>
+      <text x="66" y="69" font-size="14" fill="#178848">−3</text>
+      <text x="66" y="88" font-size="15" fill="#747681">bpm</text>
+      <use href="#normal" x="270" y="78"/>
+    </g>
+    <g transform="translate(0 215)">
+      <path d="M19 32h5l4-12 6 22 4-14 2 4h4" stroke="#ad50ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="51" y="37" font-weight="630">Heart Rate Variability</text>
+      <use href="#next" x="338" y="25"/>
+      <text x="20" y="88" font-size="34" font-weight="680">54</text>
+      <text x="66" y="69" font-size="14" fill="#178848">+4</text>
+      <text x="66" y="88" font-size="15" fill="#747681">ms</text>
+      <use href="#normal" x="270" y="78"/>
+    </g>
+  </g>
+  <rect x="18" y="755" width="366" height="148" rx="25" fill="white"/>
+  <rect y="737" height="137" width="402" fill="url(#fade)"/>
+
+  <g transform="translate(17 769)" text-anchor="middle" font-size="12" font-weight="580">
+    <rect width="368" height="71" fill="#fcfcff" stroke="white" stroke-width="2" rx="35.5" filter="url(#shadow)"/>
+    <rect x="5" y="5" width="90" height="61" rx="31" fill="#e9edf4"/>
+    <g fill="#007aff">
+      <use href="#heart" transform="translate(36 12) scale(1.17)"/>
+      <text x="50" y="55">Today</text>
+    </g>
+    <rect x="126" y="27" width="6" height="11" rx="1.7"/>
+    <rect x="135" y="22" width="6" height="16" rx="1.7"/>
+    <rect x="144" y="13" width="6" height="25" rx="1.7"/>
+    <text x="138" y="55">Trends</text>
+    <path d="M217 13h20v3h-1q0 6-6 10 6 4 6 10h1v3h-20v-3h1q0-6 6-10-6-4-6-10h-1zm4 3q1 5 6 8 5-3 6-8m-12 20h12q-1-5-6-8-5 3-6 8" fill-rule="evenodd"/>
+    <text x="227" y="55">Longevity</text>
+    <rect x="306" y="13" width="21" height="26" rx="3"/>
+    <path d="M311 20h11m-11 5h7m-10 10h17" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <text x="317" y="55">Health Insights</text>
+  </g>
+  <rect x="136" y="861" width="130" height="5" rx="2.5"/>
+</svg>

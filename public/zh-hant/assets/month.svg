@@ -1,0 +1,43 @@
+<svg lang="zh-Hant" xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166" font-size="17" font-family="system-ui, sans-serif" fill="#64697b">
+  <rect x="10" y="47" width="435" height="56" rx="2" fill="#ffeed8"/>
+  <path d="M10 12H445M10 124H445" stroke="#e8eaf0"/>
+  <path d="M10 68H445" stroke="#8d8e97" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="466" y="17">68</text>
+  <text x="466" y="73">60</text>
+  <text x="466" y="129">52</text>
+  <polyline fill="none" stroke="#f38a1c" stroke-width="2.5" stroke-linejoin="round" points="10,47 25,68 40,68 55,54 70,47 85,26 100,47 115,54 130,75 145,89 160,68 175,82 190,103 205,103 220,103 235,75 250,61 265,47 280,33 295,61 310,68 325,61 340,75 355,89 370,68 385,75 400,47 415,61 430,103 445,82"/>
+  <g fill="#ee8110">
+    <circle cx="10" cy="47" r="3.5"/>
+    <circle cx="25" cy="68" r="3.5"/>
+    <circle cx="40" cy="68" r="3.5"/>
+    <circle cx="55" cy="54" r="3.5"/>
+    <circle cx="70" cy="47" r="3.5"/>
+    <circle cx="85" cy="26" r="3.5"/>
+    <circle cx="100" cy="47" r="3.5"/>
+    <circle cx="115" cy="54" r="3.5"/>
+    <circle cx="130" cy="75" r="3.5"/>
+    <circle cx="145" cy="89" r="3.5"/>
+    <circle cx="160" cy="68" r="3.5"/>
+    <circle cx="175" cy="82" r="3.5"/>
+    <circle cx="190" cy="103" r="3.5"/>
+    <circle cx="205" cy="103" r="3.5"/>
+    <circle cx="220" cy="103" r="3.5"/>
+    <circle cx="235" cy="75" r="3.5"/>
+    <circle cx="250" cy="61" r="3.5"/>
+    <circle cx="265" cy="47" r="3.5"/>
+    <circle cx="280" cy="33" r="3.5"/>
+    <circle cx="295" cy="61" r="3.5"/>
+    <circle cx="310" cy="68" r="3.5"/>
+    <circle cx="325" cy="61" r="3.5"/>
+    <circle cx="340" cy="75" r="3.5"/>
+    <circle cx="355" cy="89" r="3.5"/>
+    <circle cx="370" cy="68" r="3.5"/>
+    <circle cx="385" cy="75" r="3.5"/>
+    <circle cx="400" cy="47" r="3.5"/>
+    <circle cx="415" cy="61" r="3.5"/>
+    <circle cx="430" cy="103" r="3.5"/>
+    <circle cx="445" cy="82" r="3.5"/>
+  </g>
+  <text x="6" y="159">29 天前</text>
+  <text x="449" y="159" text-anchor="end">今天</text>
+</svg>

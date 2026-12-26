@@ -103,7 +103,7 @@
     <text x="20" y="81" font-size="34" font-weight="680">58</text>
     <text x="66" y="62" font-size="14" fill="#178848">−2</text>
     <text x="66" y="81" font-size="15" fill="#747681">次/分</text>
-    <use href="#normal" x="297" y="71"/>
+    <use href="#normal" x="270" y="71"/>
 
     <g transform="translate(0 103)">
       <path fill="#6057db" d="M34 19a12 12 0 1 0 9 17 11 11 0 0 1-9-17m6 0 1.2 3.4L45 24l-3.8 1.2L40 29l-1.5-3.8L35 24l3.5-1.6Z"/>
@@ -112,7 +112,7 @@
       <text x="20" y="88" font-size="34" font-weight="680">52</text>
       <text x="66" y="69" font-size="14" fill="#178848">−3</text>
       <text x="66" y="88" font-size="15" fill="#747681">次/分</text>
-      <use href="#normal" x="297" y="78"/>
+      <use href="#normal" x="270" y="78"/>
     </g>
     <g transform="translate(0 215)">
       <path d="M19 32h5l4-12 6 22 4-14 2 4h4" stroke="#ad50ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -121,7 +121,7 @@
       <text x="20" y="88" font-size="34" font-weight="680">54</text>
       <text x="66" y="69" font-size="14" fill="#178848">+4</text>
       <text x="66" y="88" font-size="15" fill="#747681">毫秒</text>
-      <use href="#normal" x="297" y="78"/>
+      <use href="#normal" x="270" y="78"/>
     </g>
   </g>
   <rect x="18" y="755" width="366" height="148" rx="25" fill="white"/>
