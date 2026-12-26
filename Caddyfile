@@ -1,0 +1,15 @@
+{
+	admin off
+}
+
+:{$PORT:8080} {
+	bind {$BIND_ADDRESS:0.0.0.0}
+	root * ./public
+	encode zstd gzip
+	header {
+		Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+		Referrer-Policy "no-referrer"
+		X-Content-Type-Options "nosniff"
+	}
+	file_server
+}

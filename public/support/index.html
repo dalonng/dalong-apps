@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持与常见问题 · BeatSense 心律感知</title>
+  <meta name="description" content="连接 Apple 健康，了解 BeatSense 的个人基线和睡眠分期，排查记录缺失或同步问题，联系开发者。">
+  <link rel="icon" href="/assets/beatsense.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="brand" href="/"><img src="/assets/beatsense.svg" alt="" width="44" height="44">BeatSense</a>
+    <nav aria-label="主导航">
+      <a href="/">概览</a>
+      <a href="/#features">功能</a>
+      <a href="/support/" aria-current="page">技术支持</a>
+      <a href="/privacy/">隐私政策</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banner">
+      <div class="wrap">
+        <h1>技术支持</h1>
+        <p>BeatSense 心律感知 · iPhone 和 iPad</p>
+      </div>
+    </div>
+    <div class="wrap document">
+      <aside aria-label="技术支持目录">
+        <a href="#start">快速上手</a>
+        <a href="#questions">常见问题</a>
+        <a href="#contact">联系开发者</a>
+      </aside>
+      <div>
+        <section id="start">
+          <h2>快速上手</h2>
+          <ol>
+            <li>确认设备运行 iOS 27、iPadOS 27 或更高版本。打开 Apple 的“健康”App，看看是否已有心率或睡眠等记录。</li>
+            <li>打开 BeatSense，轻点“继续”。在系统授权页选择允许读取的类别，至少选择一项已有记录的指标。</li>
+            <li>回到“今天”查看最新读数。轻点睡眠卡片查看分期，或在“趋势”中切换近 7 天和 30 天。</li>
+          </ol>
+        </section>
+
+        <section id="questions">
+          <h2>常见问题</h2>
+          <details id="baselines" open>
+            <summary>个人基线怎么算？为什么还没显示？</summary>
+            <p>以静息心率为例，BeatSense 把过去每天可比较的读数从小到大排列，取中间值作为基线。图中的色带表示这组读数中间约 80% 的分布范围。它描述个人波动，不能用来诊断疾病。</p>
+            <p>静息心率、睡眠心率和 HRV 优先用昨天往前 28 天里的至少 21 天计算。记录较少时，会尝试 14 天里至少 10 天、7 天里至少 5 天。换了数据来源或设备型号，能比较的记录可能会减少。</p>
+          </details>
+          <details>
+            <summary>已经授权，为什么还停在欢迎页？</summary>
+            <p>打开“设置” → “隐私与安全性” → “健康”，选择“心律感知”（BeatSense），检查是否允许读取已有记录的项目。只分享出生日期、生理性别或体力消耗，无法完成连接。</p>
+            <p>返回 App 后会自动检查。没有可见记录可能是尚未测量或同步完成。先到“健康”中确认数据，也可以参考 <a href="https://support.apple.com/zh-cn/108779">Apple 的健康数据管理指南</a>。</p>
+          </details>
+          <details>
+            <summary>睡眠时长为什么和“健康”里的不同？</summary>
+            <p>BeatSense 把睡眠归到醒来的那天，选取实际睡眠时长最长的一段作为主睡眠。单独的午睡、清醒时段和没有记录的间隔都不会计入。如果来源只记录了总时长，页面就无法显示详细分期。</p>
+          </details>
+          <details>
+            <summary>有心率记录，为什么看不到睡眠心率？</summary>
+            <p>睡眠心率只统计落在当晚主睡眠内的心率测量。请检查是否同时允许读取睡眠和心率，并确认睡眠期间有读数。白天的测量不会填入夜间空缺。</p>
+          </details>
+          <details>
+            <summary>首次同步需要多久？中途退出怎么办？</summary>
+            <p>首次同步先处理最近 90 天，再分批补齐更早的记录。耗时取决于记录数量。中断后重新打开 App，解锁设备并保持在前台，BeatSense 会从上次保存的进度继续。</p>
+          </details>
+          <details>
+            <summary>趋势图里的虚线代表什么？</summary>
+            <p>连接两个读数的虚线表示中间有日期缺少数据。点一下那天可以查看是否有记录。计算平均值时会跳过缺失的日期。横贯图表的水平虚线则表示个人基线。</p>
+          </details>
+          <details>
+            <summary>怎样更改权限或清除本机记录？</summary>
+            <p>可以随时在系统设置中关闭某一项的读取权限。要清除 BeatSense 已保存的本机数据，请选择“删除 App”。具体区别见<a href="/privacy/#control">权限与删除</a>。</p>
+          </details>
+        </section>
+
+        <section id="contact" class="contact">
+          <h2>联系开发者</h2>
+          <p>仍然遇到问题？请发邮件至 <a href="mailto:dalonng@gmail.com?subject=BeatSense%20Support">dalonng@gmail.com</a>，附上设备型号、系统版本、BeatSense 版本和复现步骤。</p>
+          <p>请勿发送健康记录、出生日期或含有个人信息的截图。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 BeatSense</p>
+    <div><a href="/">返回首页</a><a href="/privacy/">隐私政策</a><a href="mailto:dalonng@gmail.com">联系我们</a></div>
+  </footer>
+</body>
+</html>

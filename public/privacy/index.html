@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · BeatSense 心律感知</title>
+  <meta name="description" content="了解 BeatSense 如何读取 Apple 健康记录、在本机保存和处理数据，以及如何更改权限、删除本机数据或联系开发者。">
+  <link rel="icon" href="/assets/beatsense.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="wrap masthead">
+    <a class="brand" href="/"><img src="/assets/beatsense.svg" alt="" width="44" height="44">BeatSense</a>
+    <nav aria-label="主导航">
+      <a href="/">概览</a>
+      <a href="/#features">功能</a>
+      <a href="/support/">技术支持</a>
+      <a href="/privacy/" aria-current="page">隐私政策</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banner">
+      <div class="wrap">
+        <h1>隐私政策</h1>
+        <p>更新于 <time datetime="2026-12-26">2026 年 12 月 26 日</time></p>
+      </div>
+    </div>
+    <div class="wrap document">
+      <aside aria-label="隐私政策目录">
+        <a href="#health">健康数据</a>
+        <a href="#storage">本机存储</a>
+        <a href="#control">权限与删除</a>
+        <a href="#diagnostics">诊断日志</a>
+        <a href="#website">网站与外部链接</a>
+        <a href="#contact">隐私联系</a>
+      </aside>
+      <div>
+        <section id="health">
+          <h2>健康数据</h2>
+          <p>这份政策适用于 BeatSense（心律感知）和本网站。使用 App 无需注册账号。BeatSense 通过 HealthKit 只读访问你授权的 Apple 健康记录，不会向“健康”写入、修改或删除记录。</p>
+          <ul>
+            <li>心率、静息心率、心率变异性（HRV）、血氧、呼吸频率、最大摄氧量和睡眠记录用于展示读数、睡眠分期、个人基线与趋势。</li>
+            <li>数据来源和设备型号用于匹配可比较的历史记录。</li>
+            <li>出生日期、生理性别和体力消耗均为可选项。出生日期用于匹配睡眠时长建议，也可与生理性别和最大摄氧量一起用于估算心肺适能年龄。体力消耗用于计算心脏点数。</li>
+          </ul>
+        </section>
+
+        <section id="storage">
+          <h2>本机存储</h2>
+          <p>BeatSense 在设备上分析健康记录，保存测量数据、睡眠摘要、个人基线、趋势和同步进度。健康记录不上传至开发者的服务器，也不用于广告。出生日期和生理性别仅在计算时使用，App 不保存这两项资料。</p>
+          <p>历史数据库和长期趋势缓存使用系统文件保护，并排除在设备备份之外。“今天”的启动预览单独加密保存，密文可能随系统偏好设置备份，解密密钥仅保留在当前设备上。</p>
+        </section>
+
+        <section id="control">
+          <h2>权限与删除</h2>
+          <p>你可以随时打开“设置” → “隐私与安全性” → “健康”，选择“心律感知”（BeatSense），按类别关闭读取权限。撤销权限会阻止后续读取，已经同步到本机的历史记录可能仍会保留。</p>
+          <p>要清除 BeatSense 的本机数据，请在系统中选择“删除 App”。仅从主屏幕移除图标或选择<a href="https://support.apple.com/zh-cn/108429">“卸载 App”</a>会保留数据。Apple 健康中的原始记录由你单独管理，详见 <a href="https://support.apple.com/zh-cn/108779">Apple 的健康数据管理指南</a>。</p>
+        </section>
+
+        <section id="diagnostics">
+          <h2>诊断日志</h2>
+          <p>启用远程诊断的版本会通过 HTTPS 将运行日志发送到 OpenObserve 服务，帮助开发者排查加载缓慢、同步失败等问题。日志可能包含 App 版本、运行时间、指标名称、加载耗时和运行结果，不包含健康测量值或样本采集时间。</p>
+        </section>
+
+        <section id="website">
+          <h2>网站与外部链接</h2>
+          <p>本站用示例数据演示功能，无法访问设备中的健康记录。网站不设置跟踪 Cookie，也未嵌入第三方广告或分析脚本。提供网页服务时，托管服务可能处理 IP 地址、请求路径和访问时间等连接信息。</p>
+          <p>如果你打开 Apple 支持页面或 App 内文章的参考链接，目标网站会按其自己的隐私政策处理访问请求。</p>
+        </section>
+
+        <section id="contact" class="contact">
+          <h2>隐私联系</h2>
+          <p>如需咨询隐私问题，或申请删除曾主动提供的信息，请发邮件至 <a href="mailto:dalonng@gmail.com?subject=BeatSense%20Privacy">dalonng@gmail.com</a>。</p>
+          <p>联系开发者时，你的邮箱地址和邮件内容将用于处理请求。请避免发送健康记录或其他敏感信息。</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 BeatSense</p>
+    <div><a href="/">返回首页</a><a href="/support/">技术支持</a><a href="mailto:dalonng@gmail.com">联系我们</a></div>
+  </footer>
+</body>
+</html>
